@@ -1,0 +1,8 @@
+{
+  "name": "Keflo AI",
+  "description": "AI-driven agricultural advisory tool for East African smallholder farmers, providing crop diagnosis and climate-smart planting schedules.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ]
+}
